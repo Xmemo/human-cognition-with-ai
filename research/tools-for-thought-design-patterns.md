@@ -38,3 +38,7 @@ Richard Banks and Sean Rintel, March 2026, [Better Thinking Through AI](https://
 Use existing weekly R4/R2/R6 scans as discovery inputs after this index is reviewed and merged; a separate automation is not required. For each new candidate record canonical URL, date, task, interaction sequence, implementation/demo/license availability, study design/sample/outcomes, limitations, relevant radar and transfer hypothesis. Distinguish commercial product, open-source implementation, lab prototype, conceptual argument, and controlled evidence. Do not infer efficacy from a demo; do not silently promote a design note into the evidence baseline. Verify repo access/license before reuse; no local installation or usability test performed in this initial pass.
 
 For Self-Cultivation Lab, Control/Retention/Variance are useful assessment questions, not mandatory criteria for every archive or life-art product. Long-term tool reliance can be legitimate accessibility or extended cognition; test retention when independent skill formation is the aim. No requirement to add friction to routine tasks. Broader life outcomes need their own evidence.
+
+## Companion project / 关联实验室
+
+[Self-Cultivation Lab — Cultivate Yourself (PR #31)](https://github.com/Xmemo/CC-OPC-OS/pull/31) applies this index to digital tools for living. The philosophy and manifesto live there; empirical cognition evidence remains here. Matthew Dennis is retained as an adjacent archival source rather than a core manifesto reference. / 两库独立维护；本库为认知科学与交互设计的证据来源，实验室为价值与作品创作的转译端。
