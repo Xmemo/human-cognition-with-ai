@@ -14,6 +14,9 @@ As memory, search, writing, reasoning, and judgment become increasingly external
 
 [中文](README.zh-CN.md) · **[Current Findings](#current-findings)** · **[Latest Research](#latest-research)** · **[Research Map](#research-map)**
 
+
+**Design resources:** [Tools for Thought — Design Patterns & Watchlist](research/tools-for-thought-design-patterns.md) (bilingual; R2/R4/R6 companion, not a new evidence baseline).
+
 ---
 
 ## Latest Research

@@ -14,6 +14,9 @@
 
 [English](README.md) · **[核心研究成果](#核心研究成果)** · **[最新研究更新](#最新研究更新)** · **[研究地图](#研究地图)**
 
+
+**设计资源：** [Tools for Thought｜认知增强工具与设计模式](research/tools-for-thought-design-patterns.md)（双语；R2/R4/R6 配套索引，不改变证据基线）。
+
 ---
 
 ## 最新研究更新
